@@ -1,0 +1,1 @@
+Place your favicon/headshot images here if not already bundled.

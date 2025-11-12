@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Internship Portfolio — Source</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    main{max-width:1100px}
+    .tabs{display:flex; gap:10px; margin-bottom:12px; flex-wrap:wrap}
+    .tabs button{padding:8px 12px; border-radius:10px; background:var(--glass); border:1px solid var(--border); color:var(--ink); font-weight:700; cursor:pointer}
+    .tabs button.active{background:linear-gradient(90deg,var(--accent),var(--accent2)); color:#001220}
+    pre{max-height:70vh; overflow:auto; background:#0a1227; border:1px solid var(--border); border-radius:16px; padding:16px}
+    code{white-space:pre; display:block}
+    a.back{display:inline-block; margin:16px 0; color:var(--ink)}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">RI<span>.</span></div>
+    <nav><a href="index.html">← Back to site</a></nav>
+  </header>
+  <main class="panel reveal shown">
+<!-- Injected: Verizon Global Solutions Technology Internship Target (R-1086610) -->
+<section id="role-target" style="margin:2rem 0;padding:1.25rem;border:1px solid #e5e7eb;border-radius:16px;box-shadow:0 2px 10px rgba(0,0,0,.06);">
+  <h2 style="margin:0 0 .5rem 0;font-size:1.75rem;line-height:1.2;">Verizon Global Solutions Technology Summer Internship (R-1086610)</h2>
+  <p style="margin:.25rem 0 .5rem 0;color:#374151;">
+    Rutgers University Candidate • Hybrid (3+ days in-office) • June–August 2026 • Apply by <strong>October 18, 2025</strong>
+  </p>
+  <ul style="margin:.5rem 0 1rem 1.25rem;line-height:1.6;">
+    <li>Coursework &amp; experience in <strong>Python</strong> and <strong>Java</strong>; hands-on scripting for data processing and automation.</li>
+    <li>Web &amp; app fundamentals: <strong>React</strong>, RESTful APIs/microservices, back-end frameworks (Flask/Express).</li>
+    <li>Interest areas: <strong>5G</strong>, <strong>AR/VR &amp; Computer Vision</strong>, analytics, and secure SDLC/QA practices.</li>
+    <li>Tooling: Git, Linux, MS Office/Google Suite; exposure to dashboards (Excel/Tableau/Power BI) and logging/monitoring concepts.</li>
+    <li>Strong written &amp; verbal communication; collaborative, fast-paced, and growth-oriented mindset.</li>
+  </ul>
+  <div style="display:flex;gap:.75rem;flex-wrap:wrap;">
+    <a href="#resume" style="background:#111827;color:#fff;padding:.6rem .9rem;border-radius:10px;text-decoration:none;">View Resume</a>
+    <a href="#credentials" style="background:#2563eb;color:#fff;padding:.6rem .9rem;border-radius:10px;text-decoration:none;">Lean Six Sigma (Yellow Belt)</a>
+    
+  </div>
+  <p style="margin-top:0.75rem;color:#6b7280;font-size:.9rem;">This site mirrors my prior Verizon application site with updated role alignment for Global Solutions Technology. \1October 14, 2025.</p>
+</section>
+
+    <h2>Source Code of this Website</h2>
+    <p class="sub">These are the exact files used to build the page you just viewed.</p>
+    <div class="tabs">
+      <button data-file="index.html" class="active">index.html</button>
+      <button data-file="style.css">style.css</button>
+      <button data-file="script.js">script.js</button>
+    </div>
+    <pre><code id="viewer"></code></pre>
+  </main>
+  <script>
+    const viewer = document.getElementById('viewer');
+    async function loadFile(name){
+      const res = await fetch(name);
+      const text = await res.text();
+      viewer.textContent = text;
+    }
+    document.querySelectorAll('.tabs button').forEach(btn=>{
+      btn.addEventListener('click', e=>{
+        document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));
+        btn.classList.add('active');
+        loadFile(btn.dataset.file);
+      });
+    });
+    loadFile('index.html');
+  </script>
+
+<script>
+window.TYPED_STRINGS = [
+  "optimizing operations with data",
+  "building measurable improvements in supply chains",
+  "designing reliable systems in code and process"
+];
+</script>
+</body>
+</html>
